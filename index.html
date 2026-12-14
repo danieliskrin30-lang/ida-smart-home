@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>IDA — Умный дом с искусственным интеллектом под ключ</title>
+  <meta name="description" content="IDA проектирует и устанавливает умные дома под ключ. От сборки шкафа автоматики до настройки света, климата и персональных сценариев с ИИ.">
+  <meta name="theme-color" content="#f8f5ef">
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="hero.webp">
+  <link rel="preload" as="font" type="font/woff2" href="manrope-cyrillic-wght-normal.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="cormorant-garamond-cyrillic-500-italic.woff2" crossorigin>
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="logotype" viewBox="0 0 102 40"><path fill="currentColor" fill-rule="evenodd" d="M0 0H6.6V40H0ZM16 0H31C43.2 0 52 8.3 52 20S43.2 40 31 40H16ZM22.6 6.1V33.9H31C39.4 33.9 45.2 28.4 45.2 20S39.4 6.1 31 6.1ZM54 40 73.2 0h7.1L100 40h-7.55L76.8 7.5 61.2 40Z"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.6"/><path d="M12 1.5v2M12 20.5v2M1.5 12h2m17 0h2M4.5 4.5l1.6 1.6M18 18l1.5 1.5m0-15L18 6M6 18l-1.5 1.5"/></symbol>
+  <symbol id="rise" viewBox="0 0 24 24"><path d="M2 17h20M5 20.5h14M6 17a6 6 0 0 1 12 0M12 4v3M4.1 8.1l1.85 1.85M20 8l-1.9 1.9M1 13.3l2 .6m20-.6-2 .6"/></symbol>
+  <symbol id="moon" viewBox="0 0 24 24"><path d="M20.9 14.6A9.2 9.2 0 0 1 9.7 3 9.3 9.3 0 1 0 20.9 14.6Z"/><path d="M17.7 2.8v5.6m-2.8-2.8h5.6"/></symbol>
+  <symbol id="light" viewBox="0 0 24 24"><path d="M9 17h6c.3-3.3 3.7-4.7 3.7-9a6.7 6.7 0 0 0-13.4 0c0 4.3 3.4 5.7 3.7 9ZM9.5 20h5M11 22.5h2"/></symbol>
+  <symbol id="temp" viewBox="0 0 24 24"><path d="M9.1 13.1V5a2.9 2.9 0 0 1 5.8 0v8.1a5 5 0 1 1-5.8 0Z"/><path d="M12 9v8m6-12h2m-2 4h1.5"/><circle cx="12" cy="17.25" r="1.2"/></symbol>
+  <symbol id="shade" viewBox="0 0 24 24"><path d="M1 3h22M3 3v18h6L7.5 14q3-5 3-11m10.5 0v18h-6l1.5-7q-3-5-3-11M3 14h4.5m9 0H21"/></symbol>
+  <symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="3.5"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path d="M7 4.5v15L20 12Z" fill="currentColor" stroke-width="2"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+  <symbol id="copy-icon" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="14" rx="2"/><path d="M15 5V4a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2"/></symbol>
+  <symbol id="mic" viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="13" rx="4"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4"/></symbol>
+</svg>
+<header class="main-header">
+  <div class="wrap topbar">
+    <a href="#home" class="logo" aria-label="IDA — на главную"><svg aria-hidden="true"><use href="#logotype"/></svg></a>
+    <nav id="navigation" aria-label="Меню сайта"><a href="#features">Возможности</a><a href="#services">Услуги</a><a href="#process">Этапы работы</a><a href="#faq">Вопросы</a></nav>
+    <button class="pill outline header-cta" data-brief>Оставить заявку</button>
+    <button class="menu-toggle" aria-expanded="false" aria-label="Меню" aria-controls="navigation"><span></span><span></span></button>
+  </div>
+</header>
+<main>
+  <section class="hero" id="home" data-time="0" aria-label="Умный дом IDA">
+    <div class="room" aria-hidden="true">
+      <div class="photos">
+        <img fetchpriority="high" src="hero.webp" width="1672" height="941" alt="Гостиная с панорамными окнами и мягким светом над диваном">
+        <img fetchpriority="low" src="day.webp" width="1672" height="941" alt="">
+        <img fetchpriority="low" src="evening.webp" width="1672" height="941" alt="">
+        <div class="glow"></div><div class="veil"></div><div class="tint"></div>
+      </div>
+    </div>
+    <div class="hero-inner wrap">
+      <div class="intro">
+        <div class="eyebrow enter"><span class="wave" aria-hidden="true"></span>Умный дом с ИИ</div>
+        <h1><span class="enter">Дом, который</span> <em class="enter">вас понимает</em></h1>
+        <p class="enter">Создаём умные дома под ключ — от&nbsp;сборки шкафа автоматики до&nbsp;настройки сценариев с&nbsp;искусственным интеллектом.</p>
+        <div class="actions enter">
+          <button class="pill dark" data-brief>Обсудить проект</button>
+          <button id="watch"><span class="circle"><svg class="icon"><use href="#play"/></svg></span>Смотреть демо</button>
+        </div>
+      </div>
+      <a class="scroll-link" href="#features"><span class="mouse" aria-hidden="true"></span>Листайте вниз</a>
+    </div>
+    <div class="devices" aria-label="Управление гостиной" role="group">
+      <button class="device lamp" data-device="0" aria-expanded="false" aria-controls="device-pop"><i></i><span><svg class="icon"><use href="#light"/></svg><b>45%</b></span></button>
+      <button class="device climate" data-device="1" aria-expanded="false" aria-controls="device-pop"><i></i><span><svg class="icon"><use href="#temp"/></svg><b>22°C</b></span></button>
+      <button class="device curtain" data-device="2" aria-expanded="false" aria-controls="device-pop"><i></i><span><svg class="icon"><use href="#shade"/></svg><b>80%</b></span></button>
+    </div>
+    <div id="device-pop" class="pop" hidden>
+      <div><label for="setting"></label><output for="setting"></output><button class="hide-pop" aria-label="Закрыть настройку"><svg class="icon"><use href="#close"/></svg></button></div>
+      <input id="setting" type="range" min="0" max="100">
+      <p></p>
+    </div>
+    <div class="times" role="group" aria-label="Время суток">
+      <button aria-pressed="true"><svg class="icon"><use href="#rise"/></svg>Утро</button>
+      <button aria-pressed="false"><svg class="icon"><use href="#sun"/></svg>День</button>
+      <button aria-pressed="false"><svg class="icon"><use href="#moon"/></svg>Вечер</button>
+    </div>
+    <span class="sr-only" id="announcement" aria-live="polite"></span>
+  </section>
+  <section id="features" class="wrap block scenarios">
+    <div class="feature-text reveal">
+      <div class="eyebrow"><span class="wave" aria-hidden="true"></span>Возможности ИИ</div>
+      <h2>Одна фраза.<br><em>Целый сценарий.</em></h2>
+      <p class="intro-copy">ИИ понимает, чего вы хотите, и&nbsp;подбирает сценарий для комнаты с&nbsp;учётом времени суток и&nbsp;показаний датчиков. Попробуйте одну из&nbsp;фраз.</p>
+      <div class="phrases" role="group" aria-label="Примеры голосовых команд">
+        <button aria-pressed="true"><svg class="icon"><use href="#mic"/></svg>«Я просыпаюсь»</button>
+        <button aria-pressed="false"><svg class="icon"><use href="#mic"/></svg>«Ужин на двоих»</button>
+        <button aria-pressed="false"><svg class="icon"><use href="#mic"/></svg>«Посмотрим кино»</button>
+      </div>
+    </div>
+    <div class="example reveal">
+      <img loading="lazy" src="waking.webp" alt="Залитая солнцем спальня">
+      <img loading="lazy" src="dinner.webp" alt="Сервированный стол под тёплым светом лампы" aria-hidden="true">
+      <img loading="lazy" src="cinema.webp" alt="Домашний кинозал с подсветкой" aria-hidden="true">
+      <div class="example-copy" aria-live="polite"><div class="eyebrow"><span class="wave" aria-hidden="true"></span><span id="room-title">Спальня</span></div><p id="answer">За окном уже светло. Шторы плавно открываются, а&nbsp;вместо верхнего света включается тихая музыка.</p></div>
+    </div>
+  </section>
+  <section id="services">
+    <div class="wrap block">
+      <div class="eyebrow reveal">Услуги IDA</div>
+      <div class="intro-row reveal"><h2>Умный дом <em>под ключ</em></h2><p>Берём на себя весь проект. Если часть работ уже сделана, подключимся на&nbsp;нужном этапе.</p></div>
+      <div class="service-grid">
+        <button class="service reveal" data-service="0"><span class="photo"><img src="plans.webp" loading="lazy" alt="Чертёж дома и образцы отделки"><span class="circle"><svg class="icon"><use href="#plus"/></svg></span></span><span>Проектирование</span></button>
+        <button class="service reveal" data-service="1"><span class="photo"><img src="panel.webp" loading="lazy" alt="Модули и проводка в шкафу автоматики"><span class="circle"><svg class="icon"><use href="#plus"/></svg></span></span><span>Сборка шкафа автоматики</span></button>
+        <button class="service reveal" data-service="2"><span class="photo"><img src="keypad.webp" loading="lazy" alt="Настенная панель управления светом"><span class="circle"><svg class="icon"><use href="#plus"/></svg></span></span><span>Монтаж и настройка ИИ</span></button>
+      </div>
+    </div>
+  </section>
+  <section id="process" class="wrap block process">
+    <div class="reveal"><div class="eyebrow">Этапы работы</div><h2>От первой встречи<br><em>до переезда</em></h2></div>
+    <ol class="steps reveal">
+      <li><h3>Знакомимся с вашим домом</h3><p>Обсуждаем планировку и привычки семьи. Что должно происходить утром в детской? Какой свет оставить ночью в коридоре?</p></li>
+      <li><h3>Согласуем проект и смету</h3><p>Отмечаем на плане датчики, клавиши и группы света. Подбираем оборудование и фиксируем состав работ.</p></li>
+      <li><h3>Собираем и подключаем систему</h3><p>Собираем шкаф автоматики, маркируем линии и проверяем модули. На объекте соединяем освещение, климат и другие системы.</p></li>
+      <li><h3>Настраиваем дом вместе с вами</h3><p>Проверяем каждый сценарий, уточняем команды для ИИ и показываем, как менять настройки вручную.</p></li>
+    </ol>
+  </section>
+  <section id="faq" class="wrap block faq">
+    <div class="reveal"><div class="eyebrow">Об автоматизации</div><h2>Частые <em>вопросы</em></h2></div>
+    <div class="questions reveal">
+      <details><summary>Чем ИИ отличается от обычной автоматики?</summary><p>Автоматика следует правилу. Например, после заката включается подсветка. ИИ помогает разобраться в запросе «Хочу почитать» и выбрать подходящие настройки света с учётом комнаты и времени суток. Конкретные действия мы согласуем с вами.</p></details>
+      <details><summary>На каком этапе лучше обратиться в IDA?</summary><p>Удобнее всего на стадии планировки, до разводки электрики. Тогда можно заранее предусмотреть место для шкафа, питание штор и расположение датчиков. Если отделка уже готова, начнём с оценки существующей проводки и совместимости устройств.</p></details>
+      <details><summary>Можно заказать только сборку шкафа?</summary><p>Да. Для начала понадобятся схема и список оборудования. Обсудим, какие линии вы хотите автоматизировать, проверим комплектность проекта и согласуем объём сборки.</p></details>
+      <details><summary>Что будет, если пропадёт интернет?</summary><p>В проекте можно предусмотреть локальное управление светом, шторами и климатом с настенных клавиш и контроллера. Облачные функции, например отдельные голосовые команды, потребуют подключения к сети.</p></details>
+      <details><summary>От чего зависит стоимость проекта?</summary><p>На смету влияют количество комнат, групп света, приводов штор, климатических зон и сложность сценариев. Для первой оценки опишите объект и выберите нужные функции в заявке.</p></details>
+    </div>
+  </section>
+  <section class="closing">
+    <div class="wrap reveal"><span class="wave" aria-hidden="true"></span><h2>Каким будет <em>ваш дом?</em></h2>
+    <p>Расскажите о планировке и выберите, что хотите автоматизировать.</p><button class="pill dark" data-brief>Составить заявку</button></div>
+  </section>
+</main>
+<footer><div class="wrap"><a href="#home" class="logo" aria-label="IDA — на главную"><svg aria-hidden="true"><use href="#logotype"/></svg></a><span>© IDA, 2026</span><a href="#home">В начало</a></div></footer>
+<dialog id="detail" aria-labelledby="detail-title">
+  <button class="circle exit" aria-label="Закрыть"><svg class="icon"><use href="#close"/></svg></button>
+  <div class="eyebrow">Услуги IDA</div><h2 id="detail-title"></h2><p id="detail-copy"></p><ul id="detail-list"></ul>
+  <button class="pill dark" id="choose-service">Обсудить услугу</button>
+</dialog>
+<dialog id="brief" aria-labelledby="brief-title">
+  <button class="circle exit" aria-label="Закрыть"><svg class="icon"><use href="#close"/></svg></button>
+  <div class="eyebrow">Заявка на проект</div>
+  <h2 id="brief-title">Ваш умный дом</h2>
+  <form id="builder">
+    <fieldset><legend>Что за объект?</legend><div class="choices">
+      <label><input type="radio" name="type" value="Квартира" checked>Квартира</label>
+      <label><input type="radio" name="type" value="Частный дом">Частный дом</label>
+      <label><input type="radio" name="type" value="Другой объект">Другое</label>
+    </div></fieldset>
+    <div class="form-row">
+      <label>Площадь, м²<input name="area" type="number" min="1" max="99999" placeholder="120" inputmode="numeric"></label>
+      <label>Услуга<select name="service"><option>Под ключ</option><option>Проектирование</option><option>Сборка шкафа автоматики</option><option>Монтаж и настройка ИИ</option></select></label>
+    </div>
+    <fieldset><legend>Что вас интересует?</legend><div class="choices checks">
+      <label><input type="checkbox" name="feature" value="Освещение">Освещение</label>
+      <label><input type="checkbox" name="feature" value="Климат">Климат</label>
+      <label><input type="checkbox" name="feature" value="Шторы">Шторы</label>
+      <label><input type="checkbox" name="feature" value="ИИ-сценарии">ИИ-сценарии</label>
+      <label><input type="checkbox" name="feature" value="Мультимедиа">Мультимедиа</label>
+    </div></fieldset>
+    <label>Пожелания<textarea name="note" rows="2" maxlength="800" placeholder="Например, хочу управлять светом голосом"></textarea></label>
+    <button type="submit" class="pill dark">Сформировать заявку</button><p class="note">Деморежим. Заявка останется на вашем устройстве.</p>
+  </form>
+  <div id="result" hidden>
+    <p>Скопируйте текст или сохраните его в файл. Заявка ещё никуда не отправлена.</p>
+    <textarea readonly id="summary" aria-label="Текст заявки" rows="8"></textarea>
+    <div class="result-actions"><button class="pill dark" id="copy"><svg class="icon"><use href="#copy-icon"/></svg>Скопировать</button><button class="pill outline" id="save">Скачать .txt</button></div>
+    <p class="note" role="status"></p><button id="edit">Изменить заявку</button>
+  </div>
+</dialog>
+<dialog id="demo" aria-label="Один день с умным домом IDA">
+  <div class="film">
+    <img src="hero.webp" alt=""><img src="day.webp" alt=""><img src="evening.webp" alt="">
+  </div>
+  <button class="circle exit" aria-label="Закрыть демо"><svg class="icon"><use href="#close"/></svg></button>
+  <div class="movie-title"><span class="wave" aria-hidden="true"></span>Один день с IDA</div>
+  <div class="movie-text" aria-live="polite"><div class="eyebrow" id="clock"></div><h2></h2><p></p></div>
+  <div class="playback">
+    <button class="circle" id="pause-btn" aria-label="Пауза"><svg class="icon"><use href="#pause"/></svg></button>
+    <div class="track"><button aria-label="Утро"></button><button aria-label="День"></button><button aria-label="Вечер"></button></div>
+    <span>00:00 / 00:21</span>
+  </div>
+</dialog>
+</body></html>
